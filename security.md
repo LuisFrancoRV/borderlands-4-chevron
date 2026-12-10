@@ -200,6 +200,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Borderlands 4 · Updated 2026-12-09 · Shared under the MIT License*
+*Borderlands 4 · Updated 2026-12-10 · Shared under the MIT License*
 
-<!-- rev 2026-12-09 -->
+<!-- rev 2026-12-10 -->
